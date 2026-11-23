@@ -1179,13 +1179,19 @@
       "metrics": {
         "views": 642,
         "likes": 2,
-        "comments": 0
+        "comments": 0,
+        "skipRate": 44.9,
+        "shares": 0,
+        "saves": 0
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/DgDuTfyjY5E_preview.mp4",
-      "cover_url": "assets/dashboard/DgDuTfyjY5E.jpg"
+      "cover_url": "assets/dashboard/DgDuTfyjY5E.jpg",
+      "hook_line": "POV: no more worrying about everything falling out",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "DgBE8FWAZSS",
@@ -1203,13 +1209,19 @@
       "metrics": {
         "views": 1643,
         "likes": 6,
-        "comments": 0
+        "comments": 0,
+        "skipRate": 46.5,
+        "shares": 0,
+        "saves": 0
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/DgBE8FWAZSS_preview.mp4",
-      "cover_url": "assets/dashboard/DgBE8FWAZSS.jpg"
+      "cover_url": "assets/dashboard/DgBE8FWAZSS.jpg",
+      "hook_line": "POV: your little essentials finally stop getting lost in your bag",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "Df-f6YNDiPz",
@@ -1227,13 +1239,19 @@
       "metrics": {
         "views": 412,
         "likes": 3,
-        "comments": 0
+        "comments": 0,
+        "skipRate": 64.7,
+        "shares": 0,
+        "saves": 0
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/Df-f6YNDiPz_preview.mp4",
-      "cover_url": "assets/dashboard/Df-f6YNDiPz.jpg"
+      "cover_url": "assets/dashboard/Df-f6YNDiPz.jpg",
+      "hook_line": "You can’t fit all that in this tiny af wallet…",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "Df77ZOHAS2a",
@@ -1251,13 +1269,19 @@
       "metrics": {
         "views": 1489,
         "likes": 4,
-        "comments": 0
+        "comments": 0,
+        "shares": 1,
+        "saves": 1,
+        "skipRate": 34
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/Df77ZOHAS2a_preview.mp4",
-      "cover_url": "assets/dashboard/Df77ZOHAS2a.jpg"
+      "cover_url": "assets/dashboard/Df77ZOHAS2a.jpg",
+      "hook_line": "POV: no more checking if your cards fell out",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "Df5VwFAnB6p",
@@ -1275,13 +1299,19 @@
       "metrics": {
         "views": 1750,
         "likes": 6,
-        "comments": 0
+        "comments": 0,
+        "skipRate": 25.7,
+        "shares": 0,
+        "saves": 0
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/Df5VwFAnB6p_preview.mp4",
-      "cover_url": "assets/dashboard/Df5VwFAnB6p.jpg"
+      "cover_url": "assets/dashboard/Df5VwFAnB6p.jpg",
+      "hook_line": "POV: you can finally stop checking if your cards are still there",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "DgDuwe_HOiu",
@@ -1297,15 +1327,21 @@
       "video_file": "videos/DgDuwe_HOiu.mp4",
       "cover": "frames/DgDuwe_HOiu/cover.jpg",
       "metrics": {
-        "views": 1016,
+        "views": 1046,
         "likes": 10,
-        "comments": 1
+        "comments": 1,
+        "saves": 5,
+        "skipRate": 44.4,
+        "shares": 0
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/DgDuwe_HOiu_preview.mp4",
-      "cover_url": "assets/dashboard/DgDuwe_HOiu.jpg"
+      "cover_url": "assets/dashboard/DgDuwe_HOiu.jpg",
+      "hook_line": "Found the ultimate iPad artist setup",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "DgBFCIQjKEH",
@@ -1323,13 +1359,19 @@
       "metrics": {
         "views": 2948,
         "likes": 13,
-        "comments": 1
+        "comments": 1,
+        "skipRate": 37.8,
+        "shares": 2,
+        "saves": 2
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/DgBFCIQjKEH_preview.mp4",
-      "cover_url": "assets/dashboard/DgBFCIQjKEH.jpg"
+      "cover_url": "assets/dashboard/DgBFCIQjKEH.jpg",
+      "hook_line": "Pleaseeeee!!!! Don’t let a perfectionist iPad artist see this…",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "Df-f6VvnKw5",
@@ -1347,13 +1389,19 @@
       "metrics": {
         "views": 2014,
         "likes": 20,
-        "comments": 0
+        "comments": 0,
+        "saves": 3,
+        "shares": 3,
+        "skipRate": 39.6
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/Df-f6VvnKw5_preview.mp4",
-      "cover_url": "assets/dashboard/Df-f6VvnKw5.jpg"
+      "cover_url": "assets/dashboard/Df-f6VvnKw5.jpg",
+      "hook_line": "Every iPad artist NEEDS",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "Df79EnhAbuv",
@@ -1371,13 +1419,19 @@
       "metrics": {
         "views": 423,
         "likes": 0,
-        "comments": 0
+        "comments": 0,
+        "saves": 1,
+        "skipRate": 59.9,
+        "shares": 0
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/Df79EnhAbuv_preview.mp4",
-      "cover_url": "assets/dashboard/Df79EnhAbuv.jpg"
+      "cover_url": "assets/dashboard/Df79EnhAbuv.jpg",
+      "hook_line": "I was never gonna ditch my folding case until this…",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "Df58t7mvnqF",
@@ -1395,13 +1449,19 @@
       "metrics": {
         "views": 2265,
         "likes": 17,
-        "comments": 0
+        "comments": 0,
+        "saves": 5,
+        "skipRate": 36.6,
+        "shares": 0
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/Df58t7mvnqF_preview.mp4",
-      "cover_url": "assets/dashboard/Df58t7mvnqF.jpg"
+      "cover_url": "assets/dashboard/Df58t7mvnqF.jpg",
+      "hook_line": "An iPad artist DREAM",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "7711022641976593677",
@@ -1417,17 +1477,22 @@
       "video_file": "videos/7711022641976593677.mp4",
       "cover": "frames/7711022641976593677/cover.jpg",
       "metrics": {
-        "views": 158,
+        "views": 160,
         "likes": 4,
         "comments": 0,
         "shares": 1,
-        "saves": 0
+        "saves": 0,
+        "avgWatchTime": 3.2,
+        "completionRate": 3.03
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/7711022641976593677_preview.mp4",
-      "cover_url": "assets/dashboard/7711022641976593677.jpg"
+      "cover_url": "assets/dashboard/7711022641976593677.jpg",
+      "hook_line": "my old wallet used to spill my stuff 24/7… this one literally stays put",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "7710653677928746253",
@@ -1447,13 +1512,18 @@
         "likes": 13,
         "comments": 0,
         "shares": 3,
-        "saves": 0
+        "saves": 0,
+        "avgWatchTime": 3.4,
+        "completionRate": 10.3
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/7710653677928746253_preview.mp4",
-      "cover_url": "assets/dashboard/7710653677928746253.jpg"
+      "cover_url": "assets/dashboard/7710653677928746253.jpg",
+      "hook_line": "my everyday essentials aren’t loose in my bag",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "7710277798354570510",
@@ -1473,13 +1543,18 @@
         "likes": 5,
         "comments": 0,
         "shares": 0,
-        "saves": 0
+        "saves": 0,
+        "avgWatchTime": 4.3,
+        "completionRate": 13.18
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/7710277798354570510_preview.mp4",
-      "cover_url": "assets/dashboard/7710277798354570510.jpg"
+      "cover_url": "assets/dashboard/7710277798354570510.jpg",
+      "hook_line": "“bet this tiny wallet can’t hold anything”",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "7709918403451948302",
@@ -1499,13 +1574,18 @@
         "likes": 7,
         "comments": 0,
         "shares": 0,
-        "saves": 1
+        "saves": 1,
+        "avgWatchTime": 5.4,
+        "completionRate": 17.51
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/7709918403451948302_preview.mp4",
-      "cover_url": "assets/dashboard/7709918403451948302.jpg"
+      "cover_url": "assets/dashboard/7709918403451948302.jpg",
+      "hook_line": "wtf how much can this tiny wallet hold??",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     },
     {
       "id": "7709522684798946591",
@@ -1525,13 +1605,18 @@
         "likes": 4,
         "comments": 0,
         "shares": 1,
-        "saves": 1
+        "saves": 1,
+        "avgWatchTime": 7.3,
+        "completionRate": 18
       },
       "metrics_observed_at": "2026-11-23",
       "collaboration": false,
       "collaboration_checked": "profile owner and post authors",
       "video_url": "assets/dashboard/7709522684798946591_preview.mp4",
-      "cover_url": "assets/dashboard/7709522684798946591.jpg"
+      "cover_url": "assets/dashboard/7709522684798946591.jpg",
+      "hook_line": "No more digging through my bag for my cards & lipgloss",
+      "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
+      "metrics_source": "Owner dashboard export 2026-11-23"
     }
   ]
 }
