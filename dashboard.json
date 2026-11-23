@@ -1401,7 +1401,17 @@
       "cover_url": "assets/dashboard/Df-f6VvnKw5.jpg",
       "hook_line": "Every iPad artist NEEDS",
       "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
-      "metrics_source": "Owner dashboard export 2026-11-23"
+      "metrics_source": "Owner dashboard export 2026-11-23",
+      "cross_platform_metrics": {
+        "youtube": {
+          "views": 24000,
+          "likes": 213,
+          "views_approximate": true,
+          "source": "owner_reported",
+          "observed_at": "2026-11-23",
+          "match_basis": "same creative identified by owner using US date"
+        }
+      }
     },
     {
       "id": "Df79EnhAbuv",
@@ -1461,7 +1471,17 @@
       "cover_url": "assets/dashboard/Df58t7mvnqF.jpg",
       "hook_line": "An iPad artist DREAM",
       "screen_text_scope": "Opening on-screen text, visually checked; emoji omitted",
-      "metrics_source": "Owner dashboard export 2026-11-23"
+      "metrics_source": "Owner dashboard export 2026-11-23",
+      "cross_platform_metrics": {
+        "youtube": {
+          "views": 8100,
+          "likes": 66,
+          "views_approximate": true,
+          "source": "owner_reported",
+          "observed_at": "2026-11-23",
+          "match_basis": "same creative identified by owner using US date"
+        }
+      }
     },
     {
       "id": "7711022641976593677",
