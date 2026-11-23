@@ -282,3 +282,22 @@ window.addEventListener('load',()=>{
   setTimeout(applyDetailedWeeklyReviewFinal,3000);
 });
 </script>
+
+<script id="youtube-cross-platform-results">
+// Keep each platform's metrics separate for the same creative.
+const renderBeforeYouTubeResults=render;
+render=()=>{
+  renderBeforeYouTubeResults();
+  list().forEach((entry,index)=>{
+    const youtube=entry.cross_platform_metrics?.youtube;
+    if(!youtube)return;
+    const author=document.querySelectorAll('#rows tr')[index]?.querySelector('.author');
+    if(!author)return;
+    const note=document.createElement('div');
+    note.style.cssText='margin-top:8px;font-size:14px;line-height:1.5;color:#546175';
+    note.textContent=`YouTube · 约${Number(youtube.views).toLocaleString('zh-CN')}播放 · ${Number(youtube.likes).toLocaleString('zh-CN')}赞`;
+    author.insertAdjacentElement('afterend',note);
+  });
+};
+render();
+</script>
